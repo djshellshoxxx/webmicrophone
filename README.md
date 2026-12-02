@@ -1,5 +1,9 @@
 # WebMicrophone
 
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="public/mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Explore Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [Project index](https://djshellshoxxx.github.io/circuitdriftlabs/#projects)
+
 A Circuit Drift Labs browser workbench for microphone recording, audio cleanup, parametric EQ, live analysis and local re-rendering.
 
 [Open WebMicrophone](https://djshellshoxxx.github.io/webmicrophone/) · [Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [Full specification](SPEC.md) · [Release verification](docs/RELEASE.md)
